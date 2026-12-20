@@ -1,5 +1,7 @@
 # Spam Email Detection System
 
+[**Open Live App**](https://mlproject-karansahu.streamlit.app/)
+
 A beginner-friendly college machine learning project that classifies email messages as Ham (0) or Spam (1). The project compares Multinomial Naive Bayes with Logistic Regression using TF-IDF text features.
 
 ## Objectives
